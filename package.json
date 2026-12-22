@@ -49,7 +49,7 @@
     "node-zstandard": "^1.2.4",
     "plotly": "^1.0.6",
     "simple-zstd": "^1.4.0",
-    "tar-fs": "^2.1.1",
+    "tar-fs": "^2.1.4",
     "zstd-codec": "^0.1.4",
     "zstd.ts": "^1.1.3"
   },
